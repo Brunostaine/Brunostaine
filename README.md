@@ -24,4 +24,4 @@ Dev Full Stack aqui de Brasília. Gosto de tirar ideia do papel e transformar em
 
 ### 📫 Bora conversar?
 
-[LinkedIn](https://www.linkedin.com/in/brunostaine/) · [staine.bruno@gmail.com](mailto:staine.bruno@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/brunostaine/)
